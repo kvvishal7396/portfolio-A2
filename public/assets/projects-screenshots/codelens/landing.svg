@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="65%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#23163d"/>
+      <stop offset="55%" stop-color="#0d101b"/>
+      <stop offset="100%" stop-color="#06070c"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <!-- editor window -->
+  <rect x="520" y="130" width="600" height="490" rx="22" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="520" y="130" width="600" height="52" rx="22" fill="#1e293b"/>
+  <circle cx="556" cy="156" r="7" fill="#ef4444"/>
+  <circle cx="580" cy="156" r="7" fill="#f59e0b"/>
+  <circle cx="604" cy="156" r="7" fill="#10b981"/>
+  <text x="640" y="161" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">main.py — Monaco + Judge0 CE</text>
+  <!-- syntax bars -->
+  <g font-family="ui-monospace, monospace" font-size="19">
+    <text x="560" y="236" fill="#c084fc">def</text><text x="606" y="236" fill="#38bdf8">extract_and_run</text><text x="795" y="236" fill="#e2e8f0">(img):</text>
+    <text x="592" y="276" fill="#e2e8f0">code = </text><text x="680" y="276" fill="#4ade80">gemini_vision</text><text x="838" y="276" fill="#e2e8f0">(img)</text>
+    <text x="592" y="316" fill="#e2e8f0">res = </text><text x="668" y="316" fill="#fbbf24">judge0.execute</text><text x="835" y="316" fill="#e2e8f0">(code)</text>
+    <text x="592" y="356" fill="#c084fc">return</text><text x="676" y="356" fill="#93c5fd">res.stdout</text>
+  </g>
+  <!-- terminal output -->
+  <rect x="556" y="420" width="528" height="162" rx="14" fill="#020617" stroke="#1e293b"/>
+  <text x="582" y="458" fill="#10b981" font-family="ui-monospace, monospace" font-size="16" font-weight="700">● RUN SUCCEEDED  ·  42 ms  ·  12 languages</text>
+  <text x="582" y="498" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="16">&gt; Output ready. 1-click AI bug fix enabled.</text>
+  <text x="582" y="538" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="15">&gt; Time Complexity: O(n log n) | Space: O(n)</text>
+  <!-- camera scan corners -->
+  <g stroke="url(#accent)" stroke-width="4" filter="url(#glow)">
+    <path d="M500 110H560M500 110V170"/>
+    <path d="M1140 110H1080M1140 110V170"/>
+    <path d="M500 640H560M500 640V580"/>
+    <path d="M1140 640H1080M1140 640V580"/>
+  </g>
+  <!-- title left -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+    <rect x="76" y="210" width="160" height="36" rx="18" fill="#2e1065" stroke="#a855f7" stroke-opacity="0.7"/>
+    <text x="156" y="233" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace, monospace" font-size="13" font-weight="700">GEMINI VISION</text>
+    <text x="76" y="330" fill="#f8fafc" font-size="78" font-weight="800" letter-spacing="-2">CodeLens</text>
+    <text x="76" y="384" fill="#a78bfa" font-size="25" font-weight="600">Screenshots → Runnable Code</text>
+    <text x="76" y="428" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">Next.js 16 · Monaco · Judge0 CE</text>
+  </g>
+</svg>

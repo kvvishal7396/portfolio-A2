@@ -1,0 +1,44 @@
+/** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === "production";
+
+const nextConfig = {
+  reactStrictMode: true,
+  cacheComponents: true,
+  async headers() {
+    const baseHeaders = [
+      {
+        source: "/(.*)",
+        headers: [
+          // SAMEORIGIN (not DENY) so the resume page can embed its own PDF;
+          // still blocks other sites from framing us (clickjacking protection).
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+
+    if (!isProd) {
+      return baseHeaders;
+    }
+
+    return [
+      ...baseHeaders,
+      {
+        source: "/assets/(.*)",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=3600, must-revalidate" },
+        ],
+      },
+      {
+        source: "/_next/static/(.*)",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+    ];
+  },
+};
+
+export default nextConfig;
