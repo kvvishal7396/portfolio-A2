@@ -55,6 +55,7 @@ const ITEMS: ShowcaseItem[] = [
       "Interactive 3D PCA embedding clusters showing token neighborhoods and cosine-similarity edges.",
     metric: "Tokenizer · 64-Dim Vectors · 3D PCA",
     accent: "#38bdf8",
+    live: "https://llm-pipeline-explorer-orcin.vercel.app",
     github: "https://github.com/kvvishal7396/llm-pipeline-explorer",
   },
   {

@@ -263,7 +263,7 @@ const projects: Project[] = [
       ],
       backend: [PROJECT_SKILLS.transformers],
     },
-    live: "#",
+    live: "https://llm-pipeline-explorer-orcin.vercel.app",
     github: "https://github.com/kvvishal7396/llm-pipeline-explorer",
     get content() {
       return (

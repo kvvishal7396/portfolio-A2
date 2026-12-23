@@ -71,6 +71,7 @@ const PROJECTS = [
   {
     title: "LLM Pipeline Explorer",
     stack: "JavaScript · HTML5 · Plotly.js · Transformers.js",
+    live: "https://llm-pipeline-explorer-orcin.vercel.app",
     github: "https://github.com/kvvishal7396/llm-pipeline-explorer",
     bullets: [
       "Zero-dependency interactive tool visualizing tokenization, dynamic vocabulary pruning (## subwords), and compression ratios.",
