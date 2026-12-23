@@ -88,14 +88,18 @@ const HeroSection = () => {
                 </Blur>
               </div>
               <div className="mt-6 flex flex-col gap-3 w-fit">
-              <Link href={"/resume"} className="flex-1">
+              <a
+                href="/Venkata_Vishaleswar_Reddy_Resume.pdf"
+                download="Venkata_Vishaleswar_Reddy_Resume.pdf"
+                className="flex-1"
+              >
                 <Box animate={!isLoading} delay={2}>
                   <Button className="flex items-center gap-2 w-full">
                     <File size={20} />
                     <p>Resume</p>
                   </Button>
                 </Box>
-              </Link>
+              </a>
               <div className="md:self-start flex gap-3">
                 <Link href={"#contact"}>
                   <Button

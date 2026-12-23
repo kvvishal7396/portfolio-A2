@@ -47,6 +47,33 @@ const CARDS = [
   },
 ];
 
+const SKILL_GROUPS = [
+  {
+    label: "Core Skills",
+    accent: "text-teal-400",
+    items: ["Python", "Terminal / Command Line", "Git & GitHub"],
+  },
+  {
+    label: "AI & Quant",
+    accent: "text-sky-400",
+    items: [
+      "AI / LLM Basics",
+      "Prompting & AI-Assisted Building",
+      "WorldQuant BRAIN (103 alphas)",
+    ],
+  },
+  {
+    label: "Web Basics",
+    accent: "text-violet-400",
+    items: ["HTML", "CSS", "Basic JavaScript (learning)"],
+  },
+  {
+    label: "Project Tools",
+    accent: "text-amber-400",
+    items: ["Google Gemini API", "Vercel", "VS Code"],
+  },
+];
+
 const HIGHLIGHTS = [
   {
     tag: "Community",
@@ -135,6 +162,45 @@ export default function AboutSection() {
           );
         })}
       </div>
+
+      {/* Honest Skills Breakdown */}
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.5 }}
+        className="mb-6 rounded-2xl border border-border/60 bg-background/55 p-6 backdrop-blur-md"
+      >
+        <div className="mb-4 flex items-center justify-between gap-3">
+          <span className="text-xs font-mono uppercase tracking-[0.18em] text-muted-foreground">
+            Skills &amp; Tools I Actually Use
+          </span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {SKILL_GROUPS.map((group) => (
+            <div
+              key={group.label}
+              className="rounded-xl border border-border/50 bg-secondary/20 p-4"
+            >
+              <span
+                className={`block text-[11px] font-mono uppercase tracking-wider mb-2.5 ${group.accent}`}
+              >
+                {group.label}
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((skill) => (
+                  <span
+                    key={skill}
+                    className="rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-foreground/90"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </motion.div>
 
       {/* LinkedIn & Community Experience Highlights */}
       <motion.div

@@ -105,10 +105,10 @@ const PROJECTS = [
 ];
 
 const SKILL_GROUPS = [
-  { label: "Languages", items: "Python, TypeScript, JavaScript, SQL, HTML5, CSS3" },
-  { label: "Web & 3D", items: "Next.js, React, Node.js, Express, Tailwind CSS, Vite, Three.js" },
-  { label: "Quant & Data", items: "WorldQuant BRAIN (103 alphas), DuckDB, PostgreSQL, SQLite, MongoDB" },
-  { label: "AI & Tooling", items: "Gemini Vision API, Transformers.js, Monaco Editor, Judge0 CE, Git, GitHub Actions, Docker, Linux/CLI, Vercel" },
+  { label: "Core Skills", items: "Python, Terminal / Command Line, Git & GitHub" },
+  { label: "AI & Quant", items: "AI / LLM Basics, Prompting & AI-Assisted Building, WorldQuant BRAIN (103 alphas)" },
+  { label: "Web Basics", items: "HTML, CSS, Basic JavaScript (learning)" },
+  { label: "Project Tools", items: "Google Gemini API, Vercel, VS Code" },
 ];
 
 export default function ResumeView() {
