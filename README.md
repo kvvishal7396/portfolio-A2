@@ -2,6 +2,7 @@
 
 1st-year B.Tech Computer Science & AI student at **Newton School of Technology (S-VYASA), Bangalore**, originally from **Hyderabad** — exploring quantitative research on **WorldQuant BRAIN (103 alphas)** and building AI & web projects.
 
+- **Live Portfolio:** [portfolio-a2-hazel.vercel.app](https://portfolio-a2-hazel.vercel.app)
 - **GitHub:** [github.com/kvvishal7396](https://github.com/kvvishal7396)
 - **LinkedIn:** [linkedin.com/in/kv-vishaleswar-reddy-8b683a432](https://www.linkedin.com/in/kv-vishaleswar-reddy-8b683a432/)
 - **Email:** `kvvishal7396@gmail.com`

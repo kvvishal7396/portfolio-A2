@@ -29,7 +29,7 @@ const config = {
   // hero line; reused as Person.description + llms.txt summary
   tagline: "CS Undergrad @ NST Bangalore · WorldQuant Explorer & Builder",
   email: "kvvishal7396@gmail.com",
-  site: "https://kvvishal7396.github.io",
+  site: "https://portfolio-a2-hazel.vercel.app",
 
   // for github stars button
   githubUsername: "kvvishal7396",
